@@ -1,0 +1,168 @@
+<!DOCTYPE html>  <html lang="id">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Resetrade - Komunitas Trading Forex & Crypto</title>  
+    <!-- Menggunakan Tailwind CSS untuk desain cepat & modern -->  
+    <script src="https://cdn.tailwindcss.com"></script>  
+    <script>  
+        tailwind.config = {  
+            theme: {  
+                extend: {  
+                    colors: {  
+                        darkBg: '#0B0F19', // Hitam kebiruan dominan  
+                        darkCard: '#131A2C', // Hitam kartu  
+                        goldAccent: '#D4AF37', // Emas premium  
+                        goldHover: '#AA8811', // Emas gelap saat hover  
+                        blueAccent: '#1E40AF', // Biru trading  
+                    }  
+                }  
+            }  
+        }  
+    </script>  
+    <!-- Font Google -->  
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">  
+    <style>  
+        body { font-family: 'Poppins', sans-serif; }  
+    </style>  
+</head>  
+<body class="bg-darkBg text-white">  <!-- NAVBAR -->  
+<nav class="border-b border-gray-800 bg-darkBg/90 backdrop-blur-md sticky top-0 z-50">  
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">  
+        <div class="flex items-center justify-between h-16">  
+            <div class="flex items-center">  
+                <span class="text-2xl font-bold tracking-wider text-white">  
+                    RESE<span class="text-goldAccent">TRADE</span>  
+                </span>  
+            </div>  
+            <div class="hidden md:block">  
+                <div class="ml-10 flex items-baseline space-x-6">  
+                    <a href="#home" class="hover:text-goldAccent px-3 py-2 text-sm font-medium transition">Home</a>  
+                    <a href="#fitur" class="hover:text-goldAccent px-3 py-2 text-sm font-medium transition">Fitur</a>  
+                    <a href="#edukasi" class="hover:text-goldAccent px-3 py-2 text-sm font-medium transition">Edukasi</a>  
+                    <a href="#testimoni" class="hover:text-goldAccent px-3 py-2 text-sm font-medium transition">Testimoni</a>  
+                </div>  
+            </div>  
+            <div>  
+                <a href="#gabung" class="bg-gradient-to-r from-goldAccent to-yellow-600 text-black font-semibold px-5 py-2 rounded-lg shadow-lg hover:brightness-110 transition duration-300 text-sm">  
+                    Gabung Komunitas  
+                </a>  
+            </div>  
+        </div>  
+    </div>  
+</nav>  
+
+<!-- HERO SECTION -->  
+<section id="home" class="relative overflow-hidden pt-20 pb-32 flex items-center justify-center min-h-[85vh]">  
+    <!-- Efek Cahaya Latar Belakang (Biru & Emas) -->  
+    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-blueAccent/20 rounded-full blur-3xl"></div>  
+    <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-goldAccent/10 rounded-full blur-3xl"></div>  
+
+    <div class="max-w-4xl mx-auto text-center px-4 relative z-10">  
+        <span class="border border-goldAccent/40 bg-goldAccent/10 text-goldAccent text-xs uppercase px-4 py-1.5 rounded-full font-semibold tracking-wider">  
+            ⚡ The Next Level Trading Community  
+        </span>  
+        <h1 class="text-4xl md:text-6xl font-extrabold mt-6 tracking-tight leading-tight">  
+            Reset Pola Pikir, <br>  
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-goldAccent to-yellow-500">  
+                Masteri Pasar Forex & Crypto  
+            </span>  
+        </h1>  
+        <p class="mt-6 text-gray-400 text-lg max-w-2xl mx-auto">  
+            Bergabunglah dengan **Resetrade**. Komunitas trading tempat berkumpulnya para trader ritel untuk belajar, berbagi sinyal akurat, dan tumbuh bersama secara konsisten.  
+        </p>  
+        <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">  
+            <a href="#gabung" class="bg-gradient-to-r from-goldAccent to-yellow-600 text-black font-bold px-8 py-3.5 rounded-xl shadow-xl hover:scale-105 transition transform duration-200">  
+                Mulai Belajar Gratis  
+            </a>  
+            <a href="#fitur" class="border border-blueAccent bg-blueAccent/10 hover:bg-blueAccent/30 text-white font-medium px-8 py-3.5 rounded-xl transition duration-200">  
+                Lihat Fitur Kami  
+            </a>  
+        </div>  
+    </div>  
+</section>  
+
+<!-- LIVE MARKET TICKER SIMULATION -->  
+<div class="bg-darkCard border-y border-gray-800 py-3 overflow-hidden whitespace-nowrap">  
+    <div class="inline-block animate-marquee text-sm font-mono tracking-wider space-x-8 text-gray-400">  
+        <span>🚀 BTC/USDT: <span class="text-green-400">$64,250 (+2.4%)</span></span>  
+        <span>💧 ETH/USDT: <span class="text-green-400">$3,450 (+1.8%)</span></span>  
+        <span>📈 EUR/USD: <span class="text-red-400">1.0845 (-0.12%)</span></span>  
+        <span>gold XAU/USD: <span class="text-green-400">$2,345 (+0.85%)</span></span>  
+        <span>🔥 SOL/USDT: <span class="text-green-400">$145 (+5.2%)</span></span>  
+    </div>  
+</div>  
+
+<!-- FITUR UTAMA -->  
+<section id="fitur" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">  
+    <div class="text-center max-w-3xl mx-auto mb-16">  
+        <h2 class="text-3xl md:text-4xl font-bold">Mengapa Harus <span class="text-goldAccent">Resetrade</span>?</h2>  
+        <p class="text-gray-400 mt-4">Kami menyediakan ekosistem lengkap untuk mendukung perjalanan trading Anda dari nol hingga profit konsisten.</p>  
+    </div>  
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">  
+        <!-- Fitur 1 -->  
+        <div class="bg-darkCard p-8 rounded-2xl border border-gray-800 hover:border-goldAccent/50 transition duration-300">  
+            <div class="w-12 h-12 rounded-xl bg-blueAccent/20 flex items-center justify-center mb-6 border border-blueAccent/30">  
+                <span class="text-blue-400 font-bold text-xl">📊</span>  
+            </div>  
+            <h3 class="text-xl font-bold text-white mb-3">Analisa & Sinyal Harian</h3>  
+            <p class="text-gray-400 text-sm leading-relaxed">  
+                Dapatkan setup teknikal dan fundamental pilihan setiap hari untuk market Forex (Major Pairs) dan Cryptocurrency potensial.  
+            </p>  
+        </div>  
+        <!-- Fitur 2 -->  
+        <div class="bg-darkCard p-8 rounded-2xl border border-gray-800 hover:border-goldAccent/50 transition duration-300">  
+            <div class="w-12 h-12 rounded-xl bg-goldAccent/10 flex items-center justify-center mb-6 border border-goldAccent/30">  
+                <span class="text-goldAccent font-bold text-xl">🎓</span>  
+            </div>  
+            <h3 class="text-xl font-bold text-white mb-3">Edukasi Terstruktur</h3>  
+            <p class="text-gray-400 text-sm leading-relaxed">  
+                Mulai dari pemahaman dasar *Price Action*, manajemen risiko (*Money Management*), hingga psikologi trading yang matang.  
+            </p>  
+        </div>  
+        <!-- Fitur 3 -->  
+        <div class="bg-darkCard p-8 rounded-2xl border border-gray-800 hover:border-goldAccent/50 transition duration-300">  
+            <div class="w-12 h-12 rounded-xl bg-blueAccent/20 flex items-center justify-center mb-6 border border-blueAccent/30">  
+                <span class="text-blue-400 font-bold text-xl">💬</span>  
+            </div>  
+            <h3 class="text-xl font-bold text-white mb-3">Diskusi Komunitas Live</h3>  
+            <p class="text-gray-400 text-sm leading-relaxed">  
+                Ruang diskusi interaktif sesama member dan mentor melalui Discord & Telegram. Tanya jawab langsung tanpa sekat.  
+            </p>  
+        </div>  
+    </div>  
+</section>  
+
+<!-- CALL TO ACTION -->  
+<section id="gabung" class="max-w-5xl mx-auto px-4 mb-24">  
+    <div class="relative bg-gradient-to-br from-darkCard to-blueAccent/30 p-10 md:p-16 rounded-3xl border border-goldAccent/30 text-center overflow-hidden">  
+        <div class="absolute -right-10 -top-10 w-40 h-40 bg-goldAccent/10 rounded-full blur-2xl"></div>  
+          
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Siap Mengubah Hasil Trading Anda?</h2>  
+        <p class="text-gray-300 max-w-2xl mx-auto mb-8">  
+            Hentikan trading sendirian yang membingungkan. Bergabunglah bersama ratusan trader lainnya di grup VIP **Resetrade** sekarang juga secara gratis.  
+        </p>  
+        <div class="inline-flex flex-col sm:flex-row gap-4 justify-center">  
+            <a href="https://t.me/username_grup_anda" target="_blank" class="bg-gradient-to-r from-goldAccent to-yellow-600 text-black font-bold px-8 py-4 rounded-xl shadow-lg hover:brightness-110 transition flex items-center justify-center gap-2">  
+                <span>📱 Gabung Telegram VIP</span>  
+            </a>  
+            <a href="https://discord.gg/username_anda" target="_blank" class="bg-[#5865F2] hover:bg-[#4752C4] text-white font-bold px-8 py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-2">  
+                <span>💬 Masuk Discord Server</span>  
+            </a>  
+        </div>  
+    </div>  
+</section>  
+
+<!-- FOOTER -->  
+<footer class="border-t border-gray-900 bg-black/40 py-8 text-center text-sm text-gray-500">  
+    <div class="max-w-7xl mx-auto px-4">  
+        <p class="font-semibold text-gray-400 mb-2">RESE<span class="text-goldAccent">TRADE</span> &copy; 2026. All Rights Reserved.</p>  
+        <p class="max-w-3xl mx-auto text-xs text-gray-600 leading-relaxed mt-4">  
+            **Disclaimer:** Trading instrumen finansial seperti Forex dan Cryptocurrency melibatkan risiko kerugian yang tinggi. Performa masa lalu tidak menjamin hasil masa depan. Seluruh konten di Resetrade murni bersifat edukasi dan informasi, bukan ajakan atau saran finansial mutlak.  
+        </p>  
+    </div>  
+</footer>
+
+</body>  
+</html>
